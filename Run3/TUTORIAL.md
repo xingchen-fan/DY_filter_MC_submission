@@ -271,6 +271,7 @@ Its recovery top-ups are `fold3fix`.
 ./submit_run3.sh 2024_2E       12 fold3 1   # fold3_1 .. fold3_12    Pei-Zhu
 ./submit_run3.sh 2024_2E       12 fold3 13  # fold3_13 .. fold3_24   Mingxu
 ./submit_run3.sh 2024_2E       12 fold3 25  # fold3_25 .. fold3_36   Mingtao
+./submit_run3.sh 2024_2E       12 fold3 38  # fold3_38 .. fold3_49   Irene Bini
 
 # 2024_2Mu -- 36 tasks
 ./submit_run3.sh 2024_2Mu      12 fold3 1   # fold3_1 .. fold3_12    Yue Pan
@@ -278,8 +279,9 @@ Its recovery top-ups are `fold3fix`.
 ./submit_run3.sh 2024_2Mu      12 fold3 25  # fold3_25 .. fold3_36   Sungbeom
 ```
 
-What fold2 adds up to (fold3 is the same without the 2022postEE and 2024_2Mu
-extras, and its 22 `2022postEE` tasks are shared by three people, 8 + 7 + 7):
+What fold2 adds up to (fold3 is the same without the 2022postEE extra, its
+12-task extra is in `2024_2E` instead of `2024_2Mu`, and its 22 `2022postEE`
+tasks are shared by three people, 8 + 7 + 7):
 
 | era | tasks | people | each | days |
 |---|---|---|---|---|
